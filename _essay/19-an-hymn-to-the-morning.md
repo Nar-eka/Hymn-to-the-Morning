@@ -74,7 +74,7 @@ speaker’s pleasant experience. This points to her depth of knowledge of Greek 
 <br>In all their pleasures in my bosom rise.
 
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;See in the east th' illustrious king of day!{% include essay/feature/aside.html text="Allusion to Apollo, god of the Sun." %}
-<br>His rising radiance drives the shades away-
+<br>His rising radiance drives the shades away&mdash;
 <br>But Oh! I feel his fervid beams too strong,
 <br>And scarce begun, concludes th' abortive song.
 
