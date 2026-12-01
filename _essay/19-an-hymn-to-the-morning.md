@@ -3,13 +3,15 @@ title: An Hymn To The Morning.
 order: 20
 byline: Nareka
 ---
+
 ## Critical Introduction to "An Hymn to the Morning"
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Phillis Wheatley Peters’s poem, “An Hymn to the
 Morning,” published in her 1773 book, _Poems on Various Subjects, Religious and Moral_,
 depicts a scene where the speaker, a poet, calls upon the nine Muses to bless her with the 
 inspiration and eloquence needed to describe the approaching dawn and its transition into 
 morning. This moment of artistic euphoria is short lived, as the speaker’s creative 
-connection to the natural world is dictated by the passage of time and thus interrupted when the increasing intensity of the sun’s rays, touches the speaker’s skin.
+connection to the natural world is dictated by the passage of time and thus interrupted when 
+the increasing intensity of the sun’s rays, touches the speaker’s skin.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;“An Hymn to the Morning” stands out as a unique addition
 to Poems on Various Subjects due to its use of imagery that highlights the beauty of nature and its
