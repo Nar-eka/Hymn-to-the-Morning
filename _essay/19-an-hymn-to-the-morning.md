@@ -81,8 +81,6 @@ skies:
 {% include essay/feature/image-gallery.html
    objectid="pwp_55;pwp_56" %}
 
-
-
 ## Contextual Accompaniment to "An Hymn to the Morning"
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The Romantic era is commonly understood to have 
 occurred from the late 1700s to the early 1800s, “[~] 1789 to 1837 was a time of great economic,
@@ -180,4 +178,5 @@ Faflak, Joel. “Historical Context.” _The Romanticism Handbook_, edited by Su
 “Zephyrus.” _Dictionary of Classic Mythology_, Oxbow Books, 2014, pp. 497. _EBSCOhost_, https://research.ebsco.com/c/mk6ktt/ebook-viewer/epub/l2ylzsczbj?route=details&link_origin=none&sid=ebsco%3Aplink.
 
 ---
+
 
