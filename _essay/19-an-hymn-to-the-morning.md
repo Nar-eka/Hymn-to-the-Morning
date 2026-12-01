@@ -8,13 +8,16 @@ byline: Nareka
 Morning,” published in her 1773 book, _Poems on Various Subjects, Religious and Moral_,
 depicts a scene where the speaker, a poet, calls upon the nine Muses to bless her with the 
 inspiration and eloquence needed to describe the approaching dawn and its transition into 
-morning. This moment of artistic euphoria is short lived, however, as the speaker’s creative connection to the natural world is dictated by the passage of time and thus interrupted when the increasing intensity of the sun’s rays touches the speaker’s skin.
+morning. This moment of artistic euphoria is short lived, however, as the speaker’s creative 
+connection to the natural world is dictated by the passage of time and thus interrupted when 
+the increasing intensity of the sun’s rays touches the speaker’s skin.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;“An Hymn to the Morning” stands out as a unique addition
 to _Poems on Various Subjects_ due to its use of imagery that highlights the beauty of nature and its
 positive effects on the human constitution. The title suggests a more
 religious or biblically reverent tone, similar to that of many of the occasional poems 
-present within the collection. Instead, the poem makes use of a much more Romantic style, which emphasizes nature’s beauty and simplicity. Wheatley Peters’s poem follows the 
+present within the collection. Instead, the poem makes use of a much more Romantic style, 
+which emphasizes nature’s beauty and simplicity. Wheatley Peters’s poem follows the 
 emerging emphasis of “_individual_ freedom,” a theme commonly explored by many writers within 
 English Romanticism (Buzzard LII). This Romantic era literary ideal revolves around the 
 “freeing of the individual mind and the individual soul,” it views the [s]ubjective 
@@ -35,19 +38,25 @@ natural world for itself (Buzzard LIII). Which can be seen further along in the 
 the speaker sits under the shade of trees and says that these trees display their “verdant 
 gloom . . . / [t]o shield [their] poet from the burning day” (Wheatley lines 11, 12).  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Another aspect of Romantic era literary tradition that Wheatley Peters makes use of in this poem, is the allusion to the
-gods and goddesses of Greek mythology. The poem uses these allusions to emphasize the liminality of the moment that the speaker is experiencing. By naming these
-mythological figures, the speaker invokes them, their powers and their related domains, which in turn places greater importance on this very brief time of emerging
-light. The poem directly names two goddesses, these being Calliope and Aurora, and only alludes to a handful of others. The “ye ever honour’d nine,” called upon in
-the first line of the poem for instance, refers to the nine Muses, nine sister goddesses from Greco-Roman religion and mythology (line 1). These nine deities are
-“[g]oddesses on whom poets and other creative artists, thinkers, and philosophers depended for their inspiration (March 322). Only one of the nine sisters is ever
-named in this poem, that being “Calliope (“Lovely Voice”),” the goddess of “epic poetry . . . [said to be] the most important Muse because she had the tutelage
-of kings” (March 322). "[B]right _Aurora_,” mentioned in the last line of the first stanza is the “goddess of dawn” (Wheatley line 4, March 95). The two goddesses,
-Calliope and Aurora are called upon directly by the speaker, with the poem emphasizing their importance by italicizing their names. However, the remaining unmade
-gods of this poem, Apollo and Zephyrus, are alluded to through their godly attributes. Apollo is the god of music, prophecy and the sun, he is also the leader of
-the [nine] Muses (March 63, 322). Zephyrus is both “the West Wind and its god. He [is] also the son of [Eos], the Greek name for Aurora” (March 497, 95). Wheatley
-Peters decides to leave these male deities unnamed, instead alluding to them through their connections to the named goddesses directly involvement in the
-speaker’s pleasant experience. This points to her depth of knowledge of Greek myth as well as the importance of the goddesses within this brief moment.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Another aspect of Romantic era literary tradition that Wheatley Peters 
+makes use of in this poem, is the allusion to the gods and goddesses of Greek mythology. The poem uses
+these allusions to emphasize the liminality of the moment that the speaker is experiencing. By naming these 
+mythological figures, the speaker invokes them, their powers and their related domains, which in turn places 
+greater importance on this very brief time of emerging light. The poem directly names two goddesses, these being 
+Calliope and Aurora, and only alludes to a handful of others. The “ye ever honour’d nine,” called upon in the first 
+line of the poem for instance, refers to the nine Muses, nine sister goddesses from Greco-Roman religion and mythology 
+(line 1). These nine deities are “[g]oddesses on whom poets and other creative artists, thinkers, and philosophers 
+depended for their inspiration (March 322). Only one of the nine sisters is ever named in this poem, that being 
+“Calliope (“Lovely Voice”),” the goddess of “epic poetry . . . [said to be] the most important Muse because she had the tutelage
+of kings” (March 322). "[B]right _Aurora_,” mentioned in the last line of the first stanza is the “goddess of dawn” 
+(Wheatley line 4, March 95). The two goddesses, Calliope and Aurora are called upon directly by the speaker, 
+with the poem emphasizing their importance by italicizing their names. However, the remaining unmade
+gods of this poem, Apollo and Zephyrus, are alluded to through their godly attributes. Apollo is the 
+god of music, prophecy and the sun, he is also the leader of the [nine] Muses (March 63, 322). Zephyrus is both 
+“the West Wind and its god. He [is] also the son of [Eos], the Greek name for Aurora” (March 497, 95). Wheatley Peters 
+decides to leave these male deities unnamed, instead alluding to them through their connections to the named goddesses 
+directly involvement in the speaker’s pleasant experience. This points to her depth of knowledge of Greek myth as well 
+as the importance of the goddesses within this brief moment.
 
 ## An HYMN to the MORNING.
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ATTEND my lays, ye ever honour'd nine, {% include essay/feature/aside.html text="An invocation of the nine Muses." %}  
