@@ -165,7 +165,8 @@ pantomime; and Urania meaning “Heavenly One,” domain astronomy and, [a]ccord
 10. [Mnemosyne](https://en.wikipedia.org/wiki/Mnemosyne#/media/File:Mosa%C3%AFque_murale_Mn%C3%A9mosyne.jpg). 
 
 ## Works Cited
-"abortive." _Merriam-Webster_. https://www.merriam-webster.com/dictionary/abortive.  
+"abortive." _Merriam-Webster_. https://www.merriam-webster.com/dictionary/abortive.
+
 “American Revolution: Timeline of the Revolution.” _National Park Service_, U. S. Department of the
 Interior. 9 Mar. 2026, https://www.nps.gov/subjects/americanrevolution/timeline.htm.
 
@@ -176,11 +177,13 @@ Interior. 9 Mar. 2026, https://www.nps.gov/subjects/americanrevolution/timeline.
 Burke, Edmund. _A Philosophical Inquiry into the Origin of Our Ideas of the Sublime and Beautiful: With an Introductory Discourse Concerning Taste_. Harper & Brothers, 1871, https://www.google.ca/books/edition/A_Philosophical_Inquiry_Into_the_Origin/xZfgxgsdbqUC?hl=en&gbpv=0.
 
 Buzzard, Laura, and Joseph Black et al., editors. Romantic Poetry and the Romantic Age. The _Broadview Anthology of Romantic Poetry_, Broadview Press, 2016, pp. XXXVII-LXV.
+
 “deck.” _Merriam-Webster_. https://www.merriam-webster.com/dictionary/deck.
 
 “Eos.” _Dictionary of Classic Mythology_, Oxbow Books, 2014, pp. 176. _EBSCOhost_, https://research.ebsco.com/c/mk6ktt/ebook-viewer/epub/l2ylzsczbj?route=details&link_origin=none&sid=ebsco%3Aplink.
 
 Faflak, Joel. “Historical Context.” _The Romanticism Handbook_, edited by Sue Chaplin and Joel Faflak, Continuum International, 2011, pp. 1-13.
+
 “hail.” _Merriam-Webster_. https://www.merriam-webster.com/dictionary/hail.
 
 “Muses.” _Dictionary of Classic Mythology_, Oxbow Books, 2014, pp. 322-3. _EBSCOhost_, https://research.ebsco.com/c/mk6ktt/ebook-viewer/epub/l2ylzsczbj?route=details&link_origin=none&sid=ebsco%3Aplink.
