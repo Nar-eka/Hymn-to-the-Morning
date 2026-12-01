@@ -3,15 +3,13 @@ title: An Hymn To The Morning.
 order: 20
 byline: Nareka
 ---
-
 ## Critical Introduction to "An Hymn to the Morning"
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Phillis Wheatley Peters’s poem, “An Hymn to the
 Morning,” published in her 1773 book, _Poems on Various Subjects, Religious and Moral_,
 depicts a scene where the speaker, a poet, calls upon the nine Muses to bless her with the 
 inspiration and eloquence needed to describe the approaching dawn and its transition into 
 morning. This moment of artistic euphoria is short lived, as the speaker’s creative 
-connection to the natural world is dictated by the passage of time and thus interrupted when 
-the increasing intensity of the sun’s rays, touches the speaker’s skin.
+connection to the natural world is dictated by the passage of time and thus interrupted when the increasing intensity of the sun’s rays, touches the speaker’s skin.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;“An Hymn to the Morning” stands out as a unique addition
 to Poems on Various Subjects due to its use of imagery that highlights the beauty of nature and its
@@ -53,41 +51,37 @@ the Muses (March 63, 322). Zephyrus is both “the West Wind and its god. He [is
 Peters’s decides to leave these male deities unnamed, instead alluding to them through their connections to the named goddesses directly involvement in the
 speaker’s pleasant experience. This points to her depth of knowledge of Greek myth as well as the importance of the goddesses within this brief moment.
 
-
 ## An HYMN to the MORNING.
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ATTEND my lays, ye ever honour'd nine, {% include essay/feature/aside.html text="An invocation of the nine Muses." %}  
+<br>Assist my labours, and my strains refine;  
+<br>In smoothest numbers pour the notes along,  
+<br>For bright _Aurora_{% include essay/feature/aside.html text="Goddess of Dawn." %} now demands my song.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ATTEND my lays, ye ever honour'd nine, {% include essay/feature/aside.html text="An invocation of the nine Muses." %}  
-Assist my labours, and my strains refine;  
-In smoothest numbers pour the notes along,  
-For bright _Aurora_{% include essay/feature/aside.html text="Goddess of Dawn." %} now demands my song.  
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_Aurora_ hail{% include essay/feature/aside.html text="hail (v.) to greet with enthusiastic approval, to greet or summon by calling" %}, and
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_Aurora_ hail{% include essay/feature/aside.html text="hail (v.) to greet with enthusiastic approval, to greet or summon by calling" %}, and
 all the thousand dies,  
-Which deck{% include essay/feature/aside.html text="deck (v.) 'to clothe in a striking or elegant manner.' Think 'deck the halls'" %} thy progress through the vaulted
+<br>Which deck{% include essay/feature/aside.html text="deck (v.) 'to clothe in a striking or elegant manner.' Think 'deck the halls'" %} thy progress through the vaulted
 skies:  
-The mourn awakes, and wide extends her rays,  
-On ev'ry leaf the gentle zephyr{% include essay/feature/aside.html text="Allusion to Zephyrus, the West Wind and its god." %} plays;  
-Harmonious lays the feather'd race resume,  
-Dart the bright eye, and shake the painted plume.
+<br>The mourn awakes, and wide extends her rays,  
+<br>On ev'ry leaf the gentle zephyr{% include essay/feature/aside.html text="Allusion to Zephyrus, the West Wind and its god." %} plays;  
+<br>Harmonious lays the feather'd race resume,  
+<br>Dart the bright eye, and shake the painted plume.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ye shady groves, your verdant gloom display  
-To shield your poet from the burning day:  
-_Calliope_{% include essay/feature/aside.html text="Most important member of the nine Muses. Goddess of epic poetry." %} awake the sacred lyre{% include essay/feature/aside.html text="Allusion to Apollo." %},  
-While thy fair sisters fan the pleasing fire:  
-The bow'rs, the gales, the variegated skies  
-In all their pleasures in my bosom rise.
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ye shady groves, your verdant gloom display  
+<br>To shield your poet from the burning day:  
+<br>_Calliope_{% include essay/feature/aside.html text="Most important member of the nine Muses. Goddess of epic poetry." %} awake the sacred lyre{% include essay/feature/aside.html text="Allusion to Apollo." %},  
+<br>While thy fair sisters fan the pleasing fire:  
+<br>The bow'rs, the gales, the variegated skies  
+<br>In all their pleasures in my bosom rise.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;See in the east th' illustrious king of day!{% include essay/feature/aside.html text="Allusion to Apollo, god of the Sun." %}  
-His rising radiance drives the shades away-  
-But Oh! I feel his fervid beams too strong,  
-And scarce begun, concludes th' abortive song.
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;See in the east th' illustrious king of day!{% include essay/feature/aside.html text="Allusion to Apollo, god of the Sun." %}  
+<br>His rising radiance drives the shades away-  
+<br>But Oh! I feel his fervid beams too strong,  
+<br>And scarce begun, concludes th' abortive song.
 
 {% include essay/feature/image-gallery.html
    objectid="pwp_55;pwp_56" %}
 
-
 ## Contextual Accompaniment to "An Hymn to the Morning"
-
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The Romantic era is commonly understood to have 
 occurred from the late 1700s to the early 1800s, “[~] 1789 to 1837 was a time of great economic,
 social, political and cultural ferment” (Faflak, 2). For Wheatley Peters, living in New England, she
@@ -96,7 +90,7 @@ would have encountered the political climate surrounding the American Revolution
 political climate of the era. It is important to recognize that Wheatley Peters was living and
 writing in a time of war and political change.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The linked video from the United States Library of Congress, simply titled ["Phillis Wheatley"](https://www.youtube.com/watch?v=TKvyjbIhnZ4) , goes into brief discussion on how the events of the American Revolution influenced some of Wheatley Peters' later writings. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The linked video from the United States Library of Congress, simply titled ["Phillis Wheatley"](https://www.youtube.com/watch?v=TKvyjbIhnZ4), goes into brief discussion on how the events of the American Revolution influenced some of Wheatley Peters' later writings. 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Just as Wheatley Peters was inspired by the Romantic era
 and its emerging emphasis on the notion of “_individual_ freedom,” that is “the freeing of the
@@ -107,8 +101,7 @@ surrounding nature, its influence of people and a person’s individual experien
 poets of the era opted to use similar wording to indicate their exploration of these themes.
 
 A few recognizable examples include:
-
-* ["An Hymn to the Evening"](link to Rowan's site) by [Phillis Wheatley Peters](https://librivox.org/poems-on-various-subjects-religious-and-moral-by-phillis-wheatley/).
+* "An Hymn to the Evening" by [Phillis Wheatley Peters](https://librivox.org/poems-on-various-subjects-religious-and-moral-by-phillis-wheatley/).
 
 * ["Ode: Intimations of Immortality"](https://dn710003.ca.archive.org/0/items/100_great_poems_2210_librivox/100greatpoems_032_cross_128kb.mp3) by [William Wordsworth](https://www.poetryfoundation.org/poems/45536/ode-intimations-of-immortality-from-recollections-of-early-childhood).
 
@@ -117,7 +110,6 @@ A few recognizable examples include:
 * ["Ode to the West Wind"](https://dn721909.ca.archive.org/0/items/hundredbestenglishpoems_2009_librivox/bestenglishpoems_074_various_128kb.mp3) by [Percy Bysshe Shelley](https://www.poetryfoundation.org/poems/45134/ode-to-the-west-wind).
 
 * ["Ode to a Nightingale"](https://dn710003.ca.archive.org/0/items/100_great_poems_2210_librivox/100greatpoems_058_cross_128kb.mp3) by [John Keats](https:/www.poetryfoundation.org/poems/44479/ode-to-a-nightingale).
-
 
 **Note:** The title of each poem contains a link to audio recordings created by volunteers on
 [LibriVox.org](https://librivox.org/). The author's name will link to a digital copy of the poem from
@@ -163,9 +155,7 @@ and the Titaness MNEMOSYNE (“Memory”)” (March 322).
 9. [Urania](https://en.wikipedia.org/wiki/Urania#/media/File:Palestra_grande_di_pompei,_affreschi_di_Moregine,_primo_triclinio_,_IV_stile,_epoca_neroniana,_le_muse_06_urania.jpg).
 10. [Mnemosyne](https://en.wikipedia.org/wiki/Mnemosyne#/media/File:Mosa%C3%AFque_murale_Mn%C3%A9mosyne.jpg). 
 
-
-<br> Works Cited
-
+## Works Cited
 “American Revolution: Timeline of the Revolution.” _National Park Service_, U. S. Department of the
 Interior. 9 Mar. 2026, https://www.nps.gov/subjects/americanrevolution/timeline.htm.
 
@@ -188,3 +178,4 @@ Faflak, Joel. “Historical Context.” _The Romanticism Handbook_, edited by Su
 “Zephyrus.” _Dictionary of Classic Mythology_, Oxbow Books, 2014, pp. 497. _EBSCOhost_, https://research.ebsco.com/c/mk6ktt/ebook-viewer/epub/l2ylzsczbj?route=details&link_origin=none&sid=ebsco%3Aplink.
 
 ---
+
