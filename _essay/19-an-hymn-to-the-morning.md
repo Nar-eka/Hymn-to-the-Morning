@@ -59,8 +59,8 @@ speaker’s pleasant experience. This points to her depth of knowledge of Greek 
 <br>In smoothest numbers pour the notes along,
 <br>For bright _Aurora_{% include essay/feature/aside.html text="Goddess of Dawn." %} now demands my song.
 
-<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_Aurora_ hail{% include essay/feature/aside.html text="hail (v.) to greet with enthusiastic approval, to greet or summon by calling" %}, and all the thousand dies,
-<br>Which deck{% include essay/feature/aside.html text="deck (v.) 'to clothe in a striking or elegant manner.' Think 'deck the halls'" %} thy progress through the vaulted skies:
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_Aurora_ hail{% include essay/feature/aside.html text="hail (v.) to greet with enthusiastic approval, to greet or summon by calling" %}, and all the thousand dies,  
+<br>Which deck{% include essay/feature/aside.html text="deck (v.) 'to clothe in a striking or elegant manner.' Think 'deck the halls'" %} thy progress through the vaulted skies:  
 <br>The mourn awakes, and wide extends her rays,
 <br>On ev'ry leaf the gentle zephyr{% include essay/feature/aside.html text="Allusion to Zephyrus, the West Wind and its god." %} plays;
 <br>Harmonious lays the feather'd race resume,
