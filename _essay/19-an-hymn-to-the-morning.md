@@ -78,7 +78,7 @@ as the importance of the goddesses within this brief moment.
 <br>The bow'rs, the gales, the variegated skies
 <br>In all their pleasures in my bosom rise.
 
-<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;See in the east th' illustrious king of day!{% include essay/feature/aside.html text="Allusion to Apollo, god of the Sun." %}  
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;See in the east th' illustrious king of day!{% include essay/feature/aside.html text="Allusion to Apollo, god of the Sun." %}
 <br>His rising radiance drives the shades away&mdash;
 <br>But Oh! I feel his fervid beams too strong,
 <br>And scarce begun, concludes th' abortive{% include essay/feature/aside.html text="abortive (adj.) imperfectly formed or developed. tending to cut short." %} song.
