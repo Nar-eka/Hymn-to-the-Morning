@@ -74,7 +74,7 @@ essay/feature/aside.html text="Allusion to Zephyrus, the West Wind and its god."
 <br>Harmonious lays the feather'd race resume,
 <br>Dart the bright eye, and shake the painted plume.
 
-<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ye shady groves, your verdant gloom display  
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ye shady groves, your verdant gloom display
 <br>To shield your poet from the burning day:
 <br>_Calliope_{% include essay/feature/aside.html text="Most important member of the nine Muses. Goddess of epic poetry." %} awake the sacred lyre{% include essay/feature/aside.html text="Allusion to Apollo." %},
 <br>While thy fair sisters fan the pleasing fire:
