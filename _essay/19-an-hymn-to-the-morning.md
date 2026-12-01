@@ -83,7 +83,7 @@ skies:
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;See in the east th' illustrious king of day!{% include essay/feature/aside.html text="Allusion to Apollo, god of the Sun." %}  
 <br>His rising radiance drives the shades away&mdash;
 <br>But Oh! I feel his fervid beams too strong,
-<br>And scarce begun, concludes th' abortive{% include essay/feature/aside.html text="abortive (adj.)imperfectly formed or developed. tending to cut short." %} song.
+<br>And scarce begun, concludes th' abortive{% include essay/feature/aside.html text="abortive (adj.) imperfectly formed or developed. tending to cut short." %} song.
 
 {% include essay/feature/image-gallery.html
    objectid="pwp_55;pwp_56" %}
